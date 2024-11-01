@@ -95,7 +95,7 @@ Pick out a few more partitions/qos combinations (remember you can see your parti
 
 ## How can I learn more about my running or pending job(s)?
 
-Get a nice summary of all of your currently running jobs including *job id* (i), *partition* (P), *job name* (j), *cpus* (C), *memory* (m), and *qos* (q).
+Get a nice summary of all of your currently running jobs including **job id** (i), **partition** (P), **job name** (j), **cpus** (C), **memory** (m), and **qos** (q).
 ```bash
 squeue -o "%i %P %j %C %m %q" --me
 ```
