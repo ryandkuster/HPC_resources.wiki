@@ -46,6 +46,11 @@ You can also get an enormous list of partitions on the cluster:
 showpartitions
 ```
 
+But what if we want to learn a bit more about the actual nodes underlying these partitions?
+```bash
+sinfo
+```
+
 ## Which partition will work the fastest for my job?
 
 ### Empirical test
