@@ -1,5 +1,3 @@
-# TODO
-
 ## General questions with bioinformatics tools:
 
 How to decide which settings to use for a job:
