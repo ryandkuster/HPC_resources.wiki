@@ -11,3 +11,45 @@
 - [ ] How to choose a particular qos/partition
 - [ ] Show-qos (sacctmgr)
 - [ ] Parsing common slurmstepd error messages and log files
+
+```bash
+
+```
+
+```bash
+squeue -u <yourusername>
+```
+
+## Which partition will work the fastest for my job?
+
+### Empirical test
+
+Make a new sbatch file called `test_short.sbatch` with the following content:
+
+```bash
+#!/bin/bash
+#SBATCH -J bwa
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=1
+#SBATCH -A ISAAC-UTK0011
+#SBATCH -p short
+#SBATCH -q short
+#SBATCH -t 01:00:00
+
+sleep 600
+```
+
+Now make another file called `test_campus.sbatch`. It might be helpful to just use `cp` from the previous file.
+
+```bash
+#!/bin/bash
+#SBATCH -J bwa
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=1
+#SBATCH -A ISAAC-UTK0011
+#SBATCH -p campus
+#SBATCH -q campus
+#SBATCH -t 01:00:00
+
+sleep 600
+```
