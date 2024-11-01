@@ -30,11 +30,11 @@ If you want to learn more about a given qos governing a partition, you can use `
 ```bash
 sacctmgr show qos where name=campus
 ```
-> [!NOTE]
-> _You can use a comma-separated list of qos to return multiple qos summaries._
+
+You can use a comma-separated list of qos to return multiple qos summaries and edit the format of the output:
 
 ```bash
-sacctmgr show qos where name=campus,short format=Name,Priority,MaxTRES,MaxWall,MaxTRESPU,MaxJobsPU,MaxSubmitPU
+sacctmgr show qos where name=campus,short format=Name,MaxWall
 ```
 
 ## Which partition will work the fastest for my job?
