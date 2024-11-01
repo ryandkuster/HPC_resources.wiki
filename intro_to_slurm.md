@@ -33,6 +33,9 @@ sacctmgr show qos where name=campus
 > [!NOTE]
 > _You can use a comma-separated list of qos to return multiple qos summaries._
 
+```bash
+sacctmgr show qos where name=campus,short format=Name,Priority,MaxTRES,MaxWall,MaxTRESPU,MaxJobsPU,MaxSubmitPU
+```
 
 ## Which partition will work the fastest for my job?
 
