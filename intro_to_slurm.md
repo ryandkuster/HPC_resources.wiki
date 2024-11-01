@@ -65,7 +65,7 @@ Make a new sbatch file called `test_short.sbatch` with the following content:
 #SBATCH -J bwa
 #SBATCH --nodes=1
 #SBATCH --cpus-per-task=1
-#SBATCH -A ISAAC-UTK0011
+#SBATCH -A ACF-UTK0011
 #SBATCH -p short
 #SBATCH -q short
 #SBATCH -t 01:00:00
@@ -82,7 +82,7 @@ Now make another file called `test_campus.sbatch`. It might be helpful to just u
 #SBATCH -J bwa
 #SBATCH --nodes=1
 #SBATCH --cpus-per-task=1
-#SBATCH -A ISAAC-UTK0011
+#SBATCH -A ACF-UTK0011
 #SBATCH -p campus
 #SBATCH -q campus
 #SBATCH -t 01:00:00
