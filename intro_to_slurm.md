@@ -42,6 +42,11 @@ But what if we want to learn a bit more about the actual nodes underlying these 
 sinfo
 ```
 
+The OIT HPSC ISAAC-NG [Running Jobs](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/running-jobs-new-cluster-kpb/) link has some very helpful additional commands, including some custom to ISAAC.
+```bash
+isaac-sinfo | grep gpu | egrep 'idle|mixed'
+```
+
 ## Which partition will work the fastest for my job?
 
 ### Empirical test
