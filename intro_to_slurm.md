@@ -12,13 +12,27 @@
 - [ ] Show-qos (sacctmgr)
 - [ ] Parsing common slurmstepd error messages and log files
 
-```bash
-
-```
 
 ```bash
 squeue -u <yourusername>
 ```
+
+## What resources do I have access to?
+
+This command will list all of your projects and which 
+```bash
+sacctmgr -p show assoc
+```
+
+## How can I learn more about the resources?
+
+If you want to learn more about a given qos governing a partition, you can use `sacctmgr` to learn more:
+```bash
+sacctmgr show qos where name=campus
+```
+> [!NOTE]
+> _You can use a comma-separated list of qos to return multiple qos summaries._
+
 
 ## Which partition will work the fastest for my job?
 
@@ -66,3 +80,7 @@ Now, using the `--test-only` flag, let's see which partition will run first with
 sbatch --test-only test_short.sbatch
 sbatch --test-only test_campus.sbatch
 ```
+
+*CHALLENGE*
+
+Pick out a few more partitions/qos combinations (remember you can see your partitions using 
