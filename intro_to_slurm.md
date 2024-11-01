@@ -49,6 +49,13 @@ isaac-sinfo | grep gpu | egrep 'idle|mixed'
 
 ## Which partition will work the fastest for my job?
 
+### Node status overview
+
+If we want to see a summary of the nodes and the CPUs on each that are Allocated, Idle, Other, Total (A/I/O/T). 
+```bash
+sinfo --Format statecompact,cpusstate,partition,nodelist --partition=campus,short
+```
+
 ### Empirical test
 
 Make a new sbatch file called `test_short.sbatch` with the following content:
