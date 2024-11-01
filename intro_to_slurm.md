@@ -90,4 +90,20 @@ sbatch --test-only test_campus.sbatch
 
 *CHALLENGE*
 
-Pick out a few more partitions/qos combinations (remember you can see your partitions using 
+Pick out a few more partitions/qos combinations (remember you can see your partitions using sacctmgr command above). Using the `sbatch --test-only` approach, which partition is going to take the absolute longest to begin?
+
+
+## How can I learn more about my running or pending job(s)?
+
+Get a nice summary of all of your currently running jobs including *job id* (i), *partition* (P), *job name* (j), *cpus* (C), *memory* (m), and *qos* (q).
+```bash
+squeue -o "%i %P %j %C %m %q" --me
+```
+
+Get a lot of information about a job in the queue.
+```bash
+scontrol show job <job_id>
+```
+
+
+
