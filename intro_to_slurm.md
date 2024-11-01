@@ -32,9 +32,13 @@ sacctmgr show qos where name=campus
 ```
 
 You can use a comma-separated list of qos to return multiple qos summaries and edit the format of the output:
-
 ```bash
 sacctmgr show qos where name=campus,short format=Name,MaxWall
+```
+
+You can also return a summary of the entire partition using `scontrol`.
+```bash
+scontrol show PartitionName=campus
 ```
 
 ## Which partition will work the fastest for my job?
