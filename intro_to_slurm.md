@@ -41,6 +41,11 @@ You can also return a summary of the entire partition using `scontrol`.
 scontrol show PartitionName=campus
 ```
 
+You can also get an enormous list of partitions on the cluster:
+```bash
+showpartitions
+```
+
 ## Which partition will work the fastest for my job?
 
 ### Empirical test
