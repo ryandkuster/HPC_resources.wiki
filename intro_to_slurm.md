@@ -38,6 +38,8 @@ Make a new sbatch file called `test_short.sbatch` with the following content:
 
 sleep 600
 ```
+> [!NOTE]
+> _Don't run this with sbatch just yet!_
 
 Now make another file called `test_campus.sbatch`. It might be helpful to just use `cp` from the previous file.
 
@@ -52,4 +54,15 @@ Now make another file called `test_campus.sbatch`. It might be helpful to just u
 #SBATCH -t 01:00:00
 
 sleep 600
+```
+
+> [!NOTE]
+> _Don't run this with sbatch just yet!_
+
+
+Now, using the `--test-only` flag, let's see which partition will run first with the exact same resource requests:
+
+```bash
+sbatch --test-only test_short.sbatch
+sbatch --test-only test_campus.sbatch
 ```
