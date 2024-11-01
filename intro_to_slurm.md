@@ -123,5 +123,11 @@ Get a lot of information about a job in the queue.
 scontrol show job <job_id>
 ```
 
-
+Modify the sbatch header to create explicit log files for stdout and stderr. You can also modify `--mail-type` to include "BEGIN".
+```bash
+#SBATCH --error=job.e%J
+#SBATCH --output=job.o%J
+#SBATCH --mail-type=END,FAIL
+#SBATCH --mail-user=<YOUR EMAIL>@<YOUR EMAIL>
+```
 
