@@ -4,7 +4,7 @@ Per the HPSC [website](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/):
 
 > The /lustre/isaac filesystem will be mounted read-only everywhere 1 May 2025, and will be decommissioned on 31 July 2025. Please move all work to the /lustre/isaac24 filesystem.
 
-A hypothetical script to preserve symlinks when syncing data from one location to a new location:
+A hypothetical script ([file](https://github.com/ryandkuster/HPC_resources/blob/main/file_transfers/rsync_links.sh)) to preserve symlinks when syncing data from one location to a new location:
 
 ```{bash}
 #!/usr/bin/env bash
