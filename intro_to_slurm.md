@@ -6,6 +6,15 @@
   - **condo-ut-genomics** (QOS: **genomics**)
   - **condo-utia** (QOS: **condo**)
 
+## Other initial good things to do
+
+The *new* `/lustre/isaac24` storage might require users to update some aliases, such as scratch directory.
+
+```bash
+
+# add to your ~/.bashrc
+export SCRATCHDIR="/lustre/isaac24/scratch/<your username goes here>"
+```
 ## QOS and partitions
 
 [Running jobs documentation](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/running-jobs-new-cluster-kpb/)
