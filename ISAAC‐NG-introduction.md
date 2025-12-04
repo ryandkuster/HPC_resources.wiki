@@ -37,6 +37,29 @@ echo hello
 # show memory/cpu/resources for current server; hit 'q' to quit
 htop
 
+# change ownership of a file/directory to add group permissions
+chmod g+w data/
+
+# print the contents of a file to stdout
+cat sample_a.txt
+
+# print the contents of a gzipped (.gz) file to stdout
+zcat sample_a.txt.gz
+
+# count the number of lines in a file
+wc -l sample_a.txt
+
+# see the first ten lines of a file
+head -n 10 sample_a.txt
+
+# use a pipe '|' to pass stdout to another command (here we can count all files with '_R1' in the name)
+ls data/*_R1* | wc -l
+
+# usa a pipe to peek at the first 4 lines of content in a gzipped file
+zcat sample_a.txt.gz | head -n 4
+
+# see the disk use (size) of a directory in human readable format
+du -sch data/
 ```
 
 ## Common commands to be mindful of
@@ -54,8 +77,30 @@ cp -r data/ ~/
 # rename sample_a.txt in the same folder with a new name (if sample_b.txt already exists it will be overwritten)
 mv sample_a.txt sample_b.txt
 
+# remove a file (forever)
+rm ./sample_a.txt
+
+# remove a directory (forever)
+rm -r data/
+
+# add the word 'hello' at the end of sample_a.txt
+echo hello >> sample_a.txt
+
+# replace sample_a.txt content with 'hello' (seriously, be careful)
+echo hello > sample_a.txt
+
 
 ```
+## Running scripts
+
+```{bash}
+# run the contents of a bash script (uses current node)
+bash script.sh
+
+# run the contents of a sbatch script (uses specified partition/qos information in sbatch header)
+sbatch script.sbatch
+```
+
 
 ## Killing jobs
 
