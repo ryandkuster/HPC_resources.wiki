@@ -1,3 +1,10 @@
+## Connect to ISAAC-NG
+
+```{bash}
+ssh <netid>@login.isaac.utk.edu
+```
+
+If your terminal isn't working, try Open OnDemand > Clusters > _ISAAC Shell Access at the [OIT HPSC](https://oit.utk.edu/hpsc/) page.
 ## Frequent commands
 
 ```{bash}
