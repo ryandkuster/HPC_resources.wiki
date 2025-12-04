@@ -1,3 +1,35 @@
+## Getting started
+
+1. [Request an account](https://portal.acf.utk.edu/user_requests/new_user/welcome/)
+2. Go to the [Submit a HPSC Request](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/Requests/ServiceDet?ID=45020&_gl=1*2w3neb*_ga*MjUyNjc4NzIyLjE3MjEyMjc2NjE.*_ga_275S8CRNYW*MTcyMjUzMTMyOS40MC4xLjE3MjI1MzE1MTIuMC4wLjA.) link and ask for a new project (this may only be performed by PIs). By default this will produce a 1TB directory in addition to the designated home and scratch directories. If more space is required consider submitting additional help tickets.
+3. Request access to the following partitions:
+  - **condo-ut-genomics** (QOS: **genomics**)
+  - **condo-utia** (QOS: **condo**)
+
+## QOS and partitions
+
+[Running jobs documentation](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/running-jobs-new-cluster-kpb/)
+
+Opportunistic partitions as of November 2024:
+
+|      Name    |  Priority |      MaxTRES |    MaxWall  |    MaxTRESPU  |MaxJobsPU |MaxSubmitPU|
+|----------    |---------- |------------- |-----------  |-------------  |--------- |-----------|
+|    campus    |         1 |       node=6 | 1-00:00:00  |      node=6   |     48   |      96   |
+|campus-gpu    |         1 |       node=2 | 1-00:00:00  |  gres/gpu=4   |      3   |       6   | 
+|     condo    |        10 |              |30-00:00:00  |               |    150   |     250   |
+|      long    |         2 |              | 6-00:00:00  |      cpu=96   |     12   |      18   |
+|campus-bigmem |         1 |       node=1 | 1-00:00:00  |      node=1   |      4   |       8   |
+|long-bigmem   |         2 |       node=1 | 6-00:00:00  |      node=1   |      2   |       4   |
+|  genomics    |         2 |       node=1 | 7-00:00:00  |      node=1   |      2   |       3   |
+|     short    |         1 |              |   03:00:00  |      cpu=64   |     12   |      18   |
+
+## Beginner resources with practical examples
+
+[2024 HPSC Fundamentals Workshop](https://github.com/ryandkuster/HPC_workshop)  
+[2024 EPP 622 ISAAC intro](https://github.com/mestato/EPP622_2024/wiki/Lab:-ISAAC%E2%80%90NG-Intro)  
+[2024 EPP 622 ISAAC cont.](https://github.com/mestato/EPP622_2024/wiki/Lab:-ISAAC%E2%80%90NG-Continued)  
+[Globus Collections](https://github.com/statonlab/StatonLabDocs/wiki/ISAAC-Globus-Collections)
+
 ## General questions with bioinformatics tools:
 
 How to decide which settings to use for a job:
