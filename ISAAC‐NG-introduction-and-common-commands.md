@@ -1,5 +1,7 @@
 ## Connect to ISAAC-NG
 
+From your local computer terminal:
+
 ```{bash}
 ssh <netid>@login.isaac.utk.edu
 ```
