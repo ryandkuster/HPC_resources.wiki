@@ -101,6 +101,15 @@ bash script.sh
 sbatch script.sbatch
 ```
 
+## Slurm commands
+
+```{bash}
+# see the current status your slurm job(s) in the queue
+squeue --me
+
+# cancel a slurm job (replace <job id> below with actual id from squeue --me above)
+scancel <job id>
+```
 
 ## Killing jobs
 
