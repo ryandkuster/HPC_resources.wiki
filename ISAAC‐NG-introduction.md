@@ -29,7 +29,6 @@ ls ~/data
 mkdir data 
 
 # add '-p' to avoid warnings about directories that already exist
-
 mkdir -p data
 
 # prints the word 'hello' to the terminal (stdout)
@@ -38,24 +37,23 @@ echo hello
 # show memory/cpu/resources for current server; hit 'q' to quit
 htop
 
-# create a new copy of sample_a.txt into your home directory
-cp sample_a.txt ~/sample_a.txt
-
-# create a new copy of sample_a.txt in the same folder with a new name
-cp sample_a.txt sample_b.txt
-
-# copy an entire directory (recursively) into your home directory
-cp -r data/ ~/
-
-# rename sample_a.txt in the same folder with a new name
-mv sample_a.txt sample_b.txt
-
 ```
 
-## Commands with a bit of danger
+## Common commands to be mindful of
 
 ```{bash}
-cp
+# create a new copy of sample_a.txt into your home directory (if sample_a.txt already exists it will be overwritten)
+cp sample_a.txt ~/sample_a.txt
+
+# create a new copy of sample_a.txt in the same folder with a new name (if sample_b.txt already exists it will be overwritten)
+cp sample_a.txt sample_b.txt
+
+# copy an entire directory (recursively) into your home directory (if ~/data already exists it will be overwritten)
+cp -r data/ ~/
+
+# rename sample_a.txt in the same folder with a new name (if sample_b.txt already exists it will be overwritten)
+mv sample_a.txt sample_b.txt
+
 
 ```
 
