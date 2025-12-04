@@ -1,7 +1,5 @@
 ## Frequent commands
 
-Note that control + c will kill an active job in an interactive session (scancel <jobid> for slurm job).
-
 ```{bash}
 # change to a directory called data if it exists
 cd data
@@ -40,16 +38,29 @@ echo hello
 # show memory/cpu/resources for current server; hit 'q' to quit
 htop
 
+# create a new copy of sample_a.txt into your home directory
+cp sample_a.txt ~/sample_a.txt
+
+# create a new copy of sample_a.txt in the same folder with a new name
+cp sample_a.txt sample_b.txt
+
+# copy an entire directory (recursively) into your home directory
+cp -r data/ ~/
+
+# rename sample_a.txt in the same folder with a new name
+mv sample_a.txt sample_b.txt
+
 ```
 
-Commands with a bit of danger:
+## Commands with a bit of danger
 
 ```{bash}
-cp sample_a.txt ~/sample_a.txt # creates a new copy of sample_a.txt in your home directory
-cp sample_a.txt sample_b.txt # creates a new copy of sample_a.txt in the same folder with a new name
-cp -r data/ ~/ # copies the entire directory (recursively) to your home directory
+cp
 
 ```
 
+## Killing jobs
+
+Note that control + c will kill an active job in an interactive session (scancel <jobid> for slurm job).
 
 
