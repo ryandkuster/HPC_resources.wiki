@@ -1,1 +1,1 @@
-[Google Doc with meeting notes](https://docs.google.com/document/d/1iiLiD4mEZayI6imEk5N_kWWPElrGNoXqIddlFQI5h5s/edit?tab=t.0)
+[Google Doc with meeting notes]
